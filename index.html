@@ -129,6 +129,16 @@
       font-size: 13px;
       color: var(--text);
     }
+    .catalog-single {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+    .catalog-single .catalog-item {
+      width: 100%;
+      max-width: 460px;
+      text-align: center;
+    }
     ul {
       margin: 8px 0 12px 0;
       padding-left: 22px;
@@ -186,7 +196,7 @@
 </head>
 <body>
   <div class="container">
-    <header class="card">
+    <header class="card" style="text-align: center;">
       <h1>
         <a href="https://www.inaturalist.org/journal/berzou/141664-catalogue-des-plantes-d-algerie" target="_blank" rel="noopener noreferrer">
           Catalogue des plantes (Vasculaires) d'Algérie
@@ -198,8 +208,7 @@
     </header>
 
     <section class="card">
-      <h2>Checklists enrichies disponibles</h2>
-      <p>Ce site contient deux variantes d'une « checklist enrichie » :</p>
+      <h2 style="text-align: center;">Variantes de la Checklist enrichie disponibles</h2>
       <div class="catalog-grid">
         <div class="catalog-item">
           <strong><a href="https://berzounature.github.io/DZPLANTS/synthese_taxons_obs_dz_V4_groupes.html">Catalogue des plantes vasculaires d'Algérie</a></strong>
@@ -210,8 +219,16 @@
           <p>Variante qui inclut les plantes captives (avec <em>casual</em>).</p>
         </div>
       </div>
+
+      <div class="catalog-single">
+        <div class="catalog-item">
+          <strong><a href="./ssecteurs/">Détail par sous-secteurs QSM</a></strong>
+          <p>Accéder aux checklists détaillées par sous-secteur phytogéographique QSM (avec ou sans <em>casual</em>).</p>
+        </div>
+      </div>
+
       <div class="actions">
-       <a class="btn btn-primary" href="https://forms.gle/rKX9L8RHVnxAHu2n6" target="_blank" rel="noopener noreferrer" title="Poser une question via le formulaire sécurisé">
+        <a class="btn btn-primary" href="https://forms.gle/rKX9L8RHVnxAHu2n6" target="_blank" rel="noopener noreferrer" title="Poser une question via le formulaire sécurisé">
           &#9993; Me contacter / Poser une question
         </a>
         <a class="btn" href="questions_reponses.html" title="Consulter le journal ouvert des questions et réponses">
@@ -243,7 +260,6 @@
     <section class="card">
       <h2>Évolutions en cours et à venir</h2>
       <div>
-        <span class="roadmap-pill">Détail par secteur QSM <a href="#ref-qsm" class="ref-link" title="Référence bibliographique QSM">[1]</a></span>
         <span class="roadmap-pill">Détail par wilaya (distribution ou checklist)</span>
         <span class="roadmap-pill">Gestion des stations ou sites connus</span>
       </div>

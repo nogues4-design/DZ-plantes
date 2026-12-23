@@ -3,292 +3,41 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="author" content="Bernard NOGUES (Berzounature)" />
-  <title>Catalogue des plantes (Vasculaires) d'Algérie — DZPLANTS</title>
+  <title>Redirection — Catalogue des plantes d'Algérie (DZPLANTS)</title>
+  <meta http-equiv="refresh" content="2; url=https://berzounature.github.io/DZPLANTS/index.html" />
+  <link rel="canonical" href="https://berzounature.github.io/DZPLANTS/index.html" />
   <style>
-    :root {
-      --bg: #f6f8fa;
-      --surface: #ffffff;
-      --border: #d0d7de;
-      --text: #1f2328;
-      --muted: #57606a;
-      --accent: #1b6b3a;
-      --accent-soft: #eef7f1;
-      --accent-border: #9fd0b3;
-      --header-bg: #eef2f6;
-    }
-    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      padding: 24px 20px 48px 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--text);
-      background: var(--bg);
-    }
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 22px 24px;
-      margin-bottom: 16px;
-    }
-    h1 {
-      margin: 0 0 8px 0;
-      font-size: 24px;
-      color: var(--accent);
-    }
-    h1 a {
-      color: inherit;
-      text-decoration: none;
-    }
-    h1 a:hover {
-      text-decoration: underline;
-    }
-    h2 {
-      margin: 0 0 12px 0;
-      font-size: 16px;
-      color: var(--text);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-    .subtitle {
-      margin: 0 0 14px 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 18px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      min-width: 220px;
-      padding: 10px 16px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--header-bg);
-      color: var(--text);
-      font-weight: 600;
-      font-size: 13px;
-      text-decoration: none;
-      text-align: center;
-    }
-    .btn:hover {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-    .btn-primary {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .btn-primary:hover {
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .catalog-grid {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f6f8fa;
+      color: #1f2328;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-top: 12px;
-    }
-    .catalog-item {
-      border: 1px solid var(--accent-border);
-      border-radius: 8px;
-      padding: 16px 18px;
-      background: var(--accent-soft);
-    }
-    .catalog-item strong {
-      display: block;
-      font-size: 15px;
-      margin-bottom: 6px;
-    }
-    .catalog-item a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .catalog-item a:hover {
-      text-decoration: underline;
-    }
-    .catalog-item p {
+      place-items: center;
+      min-height: 100vh;
       margin: 0;
-      font-size: 13px;
-      color: var(--text);
+      padding: 20px;
     }
-    .catalog-single {
-      margin-top: 14px;
-      display: flex;
-      justify-content: center;
-    }
-    .catalog-single .catalog-item {
-      width: 100%;
-      max-width: 460px;
+    .box {
+      max-width: 540px;
+      background: #fff;
+      border: 1px solid #d0d7de;
+      border-radius: 10px;
+      padding: 24px;
       text-align: center;
     }
-    ul {
-      margin: 8px 0 12px 0;
-      padding-left: 22px;
-    }
-    li {
-      margin-bottom: 5px;
-    }
-    a {
-      color: var(--accent);
-    }
-    .roadmap-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      background: #f0f4f8;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 4px 11px;
-      margin: 0 6px 6px 0;
-      color: var(--text);
-    }
-    .ref-link {
-      font-size: 11px;
-      font-weight: 700;
-      text-decoration: none;
-      vertical-align: super;
-      padding: 0 2px;
-    }
-    .ref-link:hover {
-      text-decoration: underline;
-    }
-    .references ol {
-      margin: 0;
-      padding-left: 20px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .references li:target {
-      background: var(--accent-soft);
-      border-radius: 6px;
-      padding: 4px 8px;
-    }
-    .footer {
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: center;
-    }
+    h1 { margin: 0 0 10px 0; font-size: 20px; color: #1b6b3a; }
+    p { margin: 0 0 12px 0; font-size: 14px; color: #57606a; }
+    a { color: #1b6b3a; font-weight: 600; }
   </style>
+  <script>
+    window.location.replace("https://berzounature.github.io/DZPLANTS/index.html");
+  </script>
 </head>
 <body>
-  <div class="container">
-    <header class="card" style="text-align: center;">
-      <h1>
-        <a href="https://www.inaturalist.org/journal/berzou/141664-catalogue-des-plantes-d-algerie" target="_blank" rel="noopener noreferrer">
-          Catalogue des plantes (Vasculaires) d'Algérie
-        </a>
-      </h1>
-      <p class="subtitle" style="margin-bottom: 0;">
-        Checklist enrichie à partir des observations iNaturalist, de la check-list Algérie et du référentiel taxonomique POWO.
-      </p>
-    </header>
-
-    <section class="card">
-      <h2 style="text-align: center;">Variantes de la Checklist enrichie disponibles</h2>
-      <div class="catalog-grid">
-        <div class="catalog-item">
-          <strong><a href="https://berzounature.github.io/DZPLANTS/synthese_taxons_obs_dz_V4_groupes.html">Catalogue des plantes vasculaires d'Algérie</a></strong>
-          <p>Synthèse nationale sans les observations marquées <em>casual</em>.</p>
-        </div>
-        <div class="catalog-item">
-          <strong><a href="https://berzounature.github.io/DZPLANTS/synthese_taxons_obs_dz_V4_groupes_avec_casual.html">Catalogue étendu des plantes vasculaires d'Algérie</a></strong>
-          <p>Variante qui inclut les plantes captives (avec <em>casual</em>).</p>
-        </div>
-      </div>
-
-      <div class="catalog-single">
-        <div class="catalog-item">
-          <strong><a href="./ssecteurs/">Détail par sous-secteurs QSM</a></strong>
-          <p>Accéder aux checklists détaillées par sous-secteur phytogéographique QSM (avec ou sans <em>casual</em>).</p>
-        </div>
-      </div>
-
-      <div class="actions">
-        <a class="btn btn-primary" href="https://forms.gle/rKX9L8RHVnxAHu2n6" target="_blank" rel="noopener noreferrer" title="Poser une question via le formulaire sécurisé">
-          &#9993; Me contacter / Poser une question
-        </a>
-        <a class="btn" href="questions_reponses.html" title="Consulter le journal ouvert des questions et réponses">
-          &#128172; Questions / Réponses
-        </a>
-        <a class="btn" href="https://www.inaturalist.org/journal/berzou/141664-catalogue-des-plantes-d-algerie" target="_blank" rel="noopener noreferrer">
-          Journal iNaturalist
-        </a>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>Méthodologie et contenu</h2>
-      <p>
-        La référence de base est la
-        <a href="https://www.inaturalist.org/check_lists/7647-Algeria-Check-List" target="_blank" rel="noopener noreferrer">check-list Algeria de iNaturalist</a>,
-        élargie avec tous les taxons de plantes observées sur iNaturalist, y compris tous les noms infragénériques et infraspécifiques.
-      </p>
-      <p>J'y ai mis :</p>
-      <ul>
-        <li>les statuts de présence et d'établissement de la check-list Algeria et de <a href="https://powo.science.kew.org/" target="_blank" rel="noopener noreferrer">POWO</a>,</li>
-        <li>des liens vers iNaturalist (observations et check-list),</li>
-        <li>des liens vers <a href="https://powo.science.kew.org/" target="_blank" rel="noopener noreferrer">POWO</a> pour contrôle,</li>
-        <li>et au niveau du genre, le lien vers la distribution par sous-secteur QSM <a href="#ref-qsm" class="ref-link" title="Référence bibliographique QSM">[1]</a>,</li>
-        <li>plusieurs options de tri (taxonomique, par genre, etc.) et de recherche.</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>Évolutions en cours et à venir</h2>
-      <div>
-        <span class="roadmap-pill">Détail par wilaya (distribution ou checklist)</span>
-        <span class="roadmap-pill">Gestion des stations ou sites connus</span>
-      </div>
-      <p class="subtitle" style="margin-top: 10px; margin-bottom: 0;">
-        Vos questions, commentaires, critiques constructives et signalements sont les bienvenus via le bouton de contact ou le journal Questions / Réponses.
-      </p>
-    </section>
-
-    <section class="card references" id="references">
-      <h2>Références</h2>
-      <ol>
-        <li id="ref-qsm">
-          Secteurs et sous-secteurs phytogéographiques d'après Quézel &amp; Santa (1962–1963), Figure 1 (<em>« The phytogeographical sectors and subsectors of Algeria »</em>) issue de Meddour, R., Sahar Meddour, O. &amp; Médail, F. (2021), <em>Checklist of the native tree flora of Algeria: diversity, distribution, and conservation</em>, <em>Plant Ecology and Evolution</em>, 154, 405–418 —
-          <a href="https://doi.org/10.5091/plecevo.2021.1868" target="_blank" rel="noopener noreferrer">DOI : 10.5091/plecevo.2021.1868</a>
-          (consultée sur ResearchGate,
-          <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).
-          La précision des limites issues de ce découpage vectoriel reste indicative et sujette à d'éventuelles mises au point ; le filtre est ensuite appliqué aux observations iNaturalist et injecté via des scripts Python.
-        </li>
-      </ol>
-    </section>
-
-    <footer class="card footer">
-      <div>
-        Assorti d'une licence Creative Commons (voir sur
-        <a href="https://github.com/berzounature/DZPLANTS" target="_blank" rel="noopener noreferrer">GitHub</a>)
-        pour encourager la reprise et la pérennisation de tout ou partie de ses fonctionnalités.
-      </div>
-      <div><strong>Berzounature</strong> (alias <em>Berzou</em> sur iNaturalist)</div>
-    </footer>
+  <div class="box">
+    <h1>Le catalogue a déménagé</h1>
+    <p>Vous allez être redirigé vers la nouvelle version (DZPLANTS).</p>
+    <p><a href="https://berzounature.github.io/DZPLANTS/index.html">Accéder directement au nouveau site</a></p>
   </div>
 </body>
 </html>
